@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Profile wireframe</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#666}a:hover{color:#333}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #222222; font-family: system-ui, sans-serif">
+  <div style="position: absolute; left: 0; right: 0; top: 0; height: 470px; background: #6b6b6b; display: flex; align-items: flex-start; justify-content: center; padding-top: 170px; box-sizing: border-box">
+    <svg width="72" height="60" viewBox="0 0 54 46" aria-hidden="true"><circle cx="18" cy="10" r="7" fill="#d9d9d9"></circle><path d="M2 44 L18 22 L28 34 L38 18 L52 44 Z" fill="#d9d9d9"></path></svg>
+  </div>
+  <div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 300px; height: 172px; background: linear-gradient(to bottom, rgba(34,34,34,0), #222222)"></div>
+  <div style="position: absolute; top: 56px; left: 16px; right: 16px; display: flex; justify-content: space-between">
+    <div style="width: 44px; height: 44px; border-radius: 22px; background: #d9d9d9"></div>
+    <div style="width: 104px; height: 44px; border-radius: 22px; background: #d9d9d9"></div>
+  </div>
+  <div style="position: absolute; top: 380px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 12px">
+    <div style="width: 200px; height: 28px; border-radius: 14px; background: #d9d9d9"></div>
+    <div style="width: 120px; height: 10px; border-radius: 5px; background: #8a8a8a"></div>
+    <div style="display: flex; align-items: center; gap: 18px; margin-top: 8px">
+      <div style="width: 48px; height: 48px; border-radius: 24px; background: #555555"></div>
+      <div style="width: 130px; height: 56px; border-radius: 28px; background: #d9d9d9"></div>
+      <div style="width: 48px; height: 48px; border-radius: 24px; background: #555555"></div>
+    </div>
+  </div>
+  <div style="position: absolute; top: 540px; left: 16px; right: 16px; display: flex; flex-direction: column; gap: 14px">
+    <div style="height: 100px; border-radius: 22px; background: #3a3a3a; display: flex; align-items: center; gap: 14px; padding: 0 12px">
+      <div style="width: 76px; height: 76px; border-radius: 14px; background: #d9d9d9"></div>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 8px">
+        <div style="width: 70px; height: 8px; border-radius: 4px; background: #8a8a8a"></div>
+        <div style="width: 140px; height: 14px; border-radius: 7px; background: #d9d9d9"></div>
+        <div style="width: 100px; height: 8px; border-radius: 4px; background: #8a8a8a"></div>
+      </div>
+      <div style="width: 44px; height: 44px; border-radius: 22px; background: #555555"></div>
+    </div>
+    <div style="height: 48px; border-radius: 22px; background: #333333; display: flex; gap: 6px; padding: 4px; box-sizing: border-box">
+      <div style="flex: 1; border-radius: 18px; background: #6b6b6b"></div>
+      <div style="flex: 1"></div>
+      <div style="flex: 1"></div>
+    </div>
+    <sc-for list="{{rows}}" as="r" hint-placeholder-count="2">
+      <div style="height: 66px; border-radius: 16px; background: #333333; display: flex; align-items: center; gap: 14px; padding: 0 12px">
+        <div style="width: 46px; height: 46px; border-radius: 12px; background: #6b6b6b"></div>
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 8px">
+          <div style="width: 150px; height: 12px; border-radius: 6px; background: #d9d9d9"></div>
+          <div style="width: 100px; height: 8px; border-radius: 4px; background: #8a8a8a"></div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+  <div style="position: absolute; left: 16px; right: 16px; bottom: 30px; height: 64px; border-radius: 32px; background: #d9d9d9; display: flex; align-items: center; justify-content: space-around; padding: 0 6px; box-sizing: border-box">
+    <div style="width: 60px; height: 50px; border-radius: 25px; background: #8a8a8a"></div>
+    <div style="width: 28px; height: 28px; border-radius: 8px; background: #555555"></div>
+    <div style="width: 28px; height: 28px; border-radius: 8px; background: #555555"></div>
+    <div style="width: 28px; height: 28px; border-radius: 8px; background: #555555"></div>
+    <div style="width: 28px; height: 28px; border-radius: 50%; background: #555555"></div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return { rows: [1, 2] }; }
+}
+</script>
+</body>
+</html>

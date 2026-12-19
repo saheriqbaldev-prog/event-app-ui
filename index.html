@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass Event App — UI Design · Saher Iqbal</title>
+<meta name="description" content="Mobile UI design for an events app: wireframes and a frosted-glass visual direction. Live, clickable screens.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+  :root { --bg: #08080a; --fg: #f4f4f6; --muted: #a1a1aa; --line: rgba(255,255,255,.1); --accent: #ff5a7a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(1200px 600px at 10% -10%, #3a1d12 0%, transparent 60%), radial-gradient(900px 600px at 100% 30%, #14263f 0%, transparent 60%), var(--bg); color: var(--fg); font: 16px/1.6 Inter, system-ui, sans-serif; min-height: 100vh; }
+  a { color: inherit; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 56px 24px 80px; }
+  .back { font-size: 14px; color: var(--muted); text-decoration: none; }
+  .back:hover { color: var(--fg); }
+  h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; letter-spacing: -.02em; margin: 20px 0 12px; font-weight: 800; }
+  .lead { color: var(--muted); max-width: 640px; margin: 0 0 8px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .meta li { font-size: 13px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: #d4d4d8; }
+  h2 { font-size: 22px; margin: 64px 0 6px; letter-spacing: -.01em; }
+  h2 + p { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px; }
+  figure { margin: 0; }
+  .phone { position: relative; width: 100%; aspect-ratio: 390 / 844; border-radius: 34px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 30px 60px rgba(0,0,0,.5); background: #000; }
+  .phone iframe { position: absolute; top: 0; left: 0; width: 390px; height: 844px; border: 0; transform-origin: 0 0; }
+  figcaption { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; font-size: 14px; }
+  figcaption span { font-weight: 600; }
+  figcaption a { color: var(--muted); font-size: 13px; text-decoration: none; }
+  figcaption a:hover { color: var(--accent); }
+  footer { margin-top: 80px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="https://saheriqbaldev-prog.github.io/">← Saher Iqbal · Portfolio</a>
+  <h1>Glass Event App</h1>
+  <p class="lead">A mobile UI design for discovering events and booking tickets. I started with grey wireframes to settle the layout, then explored a dark, frosted-glass visual direction with warm and cool light behind the cards.</p>
+  <p class="lead">Every screen below is live. Tap the tabs and cards inside a phone to move between screens.</p>
+  <ul class="meta"><li>UI/UX design</li><li>Mobile · 390 × 844</li><li>Wireframes → visual</li><li>HTML/CSS prototype</li></ul>
+
+  <h2>Visual direction: glass</h2>
+  <p>Version 2. Home, Discover, Event detail, Saved tickets and Profile.</p>
+  <div class="grid">
+    <figure><div class="phone"><iframe loading="lazy" title="Home screen" src="v2/Main.dc.html"></iframe></div><figcaption><span>Home</span><a href="v2/Main.dc.html">Open full screen ↗</a></figcaption></figure>
+    <figure><div class="phone"><iframe loading="lazy" title="Discover screen" src="v2/Discover.dc.html"></iframe></div><figcaption><span>Discover</span><a href="v2/Discover.dc.html">Open full screen ↗</a></figcaption></figure>
+    <figure><div class="phone"><iframe loading="lazy" title="Event detail screen" src="v2/Event.dc.html"></iframe></div><figcaption><span>Event detail</span><a href="v2/Event.dc.html">Open full screen ↗</a></figcaption></figure>
+    <figure><div class="phone"><iframe loading="lazy" title="Saved tickets screen" src="v2/Saved.dc.html"></iframe></div><figcaption><span>Saved tickets</span><a href="v2/Saved.dc.html">Open full screen ↗</a></figcaption></figure>
+    <figure><div class="phone"><iframe loading="lazy" title="Profile screen" src="v2/Profile.dc.html"></iframe></div><figcaption><span>Profile</span><a href="v2/Profile.dc.html">Open full screen ↗</a></figcaption></figure>
+  </div>
+
+  <h2>Wireframes</h2>
+  <p>Layout first: content blocks, hierarchy and the floating tab bar, before any colour.</p>
+  <div class="grid">
+    <figure><div class="phone"><iframe loading="lazy" title="Home wireframe" src="v2/WireHome.dc.html"></iframe></div><figcaption><span>Home wireframe</span><a href="v2/WireHome.dc.html">Open ↗</a></figcaption></figure>
+    <figure><div class="phone"><iframe loading="lazy" title="Profile wireframe" src="v2/WireProfile.dc.html"></iframe></div><figcaption><span>Profile wireframe</span><a href="v2/WireProfile.dc.html">Open ↗</a></figcaption></figure>
+  </div>
+
+  <h2>Version 1: solid dark</h2>
+  <p>The first visual pass, before the glass treatment.</p>
+  <div class="grid">
+    <figure><div class="phone"><iframe loading="lazy" title="Version 1 home" src="v1/Main.dc.html"></iframe></div><figcaption><span>Home (v1)</span><a href="v1/Main.dc.html">Open ↗</a></figcaption></figure>
+    <figure><div class="phone"><iframe loading="lazy" title="Version 1 profile" src="v1/Profile.dc.html"></iframe></div><figcaption><span>Profile (v1)</span><a href="v1/Profile.dc.html">Open ↗</a></figcaption></figure>
+  </div>
+
+  <footer>Designed by Saher Iqbal · <a href="https://github.com/saheriqbaldev-prog/event-app-ui">Source on GitHub</a></footer>
+</main>
+<script>
+  // Scale each 390px-wide screen to fit its card.
+  const fit = () => document.querySelectorAll('.phone').forEach((p) => {
+    p.querySelector('iframe').style.transform = 'scale(' + (p.clientWidth / 390) + ')';
+  });
+  addEventListener('resize', fit);
+  fit();
+</script>
+</body>
+</html>

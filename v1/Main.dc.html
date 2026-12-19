@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #000000; color: #ffffff; font-family: Inter, system-ui, sans-serif">
+
+  <div style="padding: 62px 20px 0 20px; display: flex; align-items: center; justify-content: space-between">
+    <h1 style="margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.5px">Home</h1>
+    <button aria-label="Your profile" style="width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.18); background: #3a3a3e; padding: 0; display: flex; align-items: center; justify-content: center; color: #c7c7cc">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>
+    </button>
+  </div>
+
+  <div style="padding: 26px 20px 12px 20px; display: flex; align-items: center; gap: 4px">
+    <h2 style="margin: 0; font-size: 21px; font-weight: 700">Top Picks for You</h2>
+  </div>
+  <div style="display: flex; gap: 12px; padding: 0 20px; overflow: hidden">
+    <a href="Profile.dc.html" style="flex: 0 0 272px; height: 340px; border-radius: 20px; overflow: hidden; position: relative; background: #3b3631; display: block">
+      <div style="position: absolute; inset: 0 0 110px 0; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35)">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 17l-5-5-9 8"></path></svg>
+      </div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 18px; background: rgba(30,28,26,0.6); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px)">
+        <div style="font-size: 13px; color: rgba(255,255,255,0.72); margin-bottom: 4px">Featured event</div>
+        <div style="font-size: 19px; font-weight: 700">Event name</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.72); margin-top: 4px">Venue · Date</div>
+      </div>
+    </a>
+    <a href="Profile.dc.html" style="flex: 0 0 272px; height: 340px; border-radius: 20px; overflow: hidden; position: relative; background: #2c3138; display: block">
+      <div style="position: absolute; inset: 0 0 110px 0; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.35)">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 17l-5-5-9 8"></path></svg>
+      </div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 18px; background: rgba(26,28,32,0.6); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px)">
+        <div style="font-size: 13px; color: rgba(255,255,255,0.72); margin-bottom: 4px">New place</div>
+        <div style="font-size: 19px; font-weight: 700">Business name</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.72); margin-top: 4px">Category · Area</div>
+      </div>
+    </a>
+  </div>
+
+  <div style="padding: 26px 20px 10px 20px; display: flex; align-items: center; gap: 4px">
+    <h2 style="margin: 0; font-size: 21px; font-weight: 700">Upcoming Events</h2>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8e8e93" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+  </div>
+  <div style="padding: 0 20px; display: flex; flex-direction: column; gap: 8px">
+    <sc-for list="{{rows}}" as="r" hint-placeholder-count="3">
+      <a href="Profile.dc.html" style="display: flex; align-items: center; gap: 14px; padding: 10px 12px; border-radius: 16px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.08)">
+        <div style="width: 46px; height: 46px; border-radius: 12px; background: rgba(255,255,255,0.1); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1">
+          <span style="font-size: 10px; font-weight: 600; color: {{accent}}">MMM</span>
+          <span style="font-size: 17px; font-weight: 700">DD</span>
+        </div>
+        <div style="flex: 1; min-width: 0">
+          <div style="font-size: 16px; font-weight: 600">{{r.title}}</div>
+          <div style="font-size: 13px; color: #a1a1a6; margin-top: 2px">{{r.sub}}</div>
+        </div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8e8e93" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+    </sc-for>
+  </div>
+
+  <a href="Profile.dc.html" style="position: absolute; left: 16px; right: 16px; bottom: 104px; height: 60px; border-radius: 30px; display: flex; align-items: center; gap: 12px; padding: 0 10px 0 8px; background: rgba(44,44,48,0.62); backdrop-filter: blur(28px) saturate(180%); -webkit-backdrop-filter: blur(28px) saturate(180%); border: 1px solid rgba(255,255,255,0.12); box-sizing: border-box">
+    <div style="width: 44px; height: 44px; border-radius: 12px; background: #3b3631"></div>
+    <div style="flex: 1; min-width: 0">
+      <div style="font-size: 15px; font-weight: 700">Your next booking</div>
+      <div style="font-size: 13px; color: #c7c7cc">Event name · Venue</div>
+    </div>
+    <span style="height: 36px; padding: 0 14px; border-radius: 18px; background: #ffffff; color: #000000; font-size: 14px; font-weight: 700; display: flex; align-items: center">Ticket</span>
+  </a>
+
+  <nav aria-label="Main" style="position: absolute; left: 16px; right: 16px; bottom: 30px; height: 64px; border-radius: 32px; display: flex; align-items: center; justify-content: space-between; padding: 0 6px; background: rgba(36,36,40,0.66); backdrop-filter: blur(28px) saturate(180%); -webkit-backdrop-filter: blur(28px) saturate(180%); border: 1px solid rgba(255,255,255,0.12); box-sizing: border-box">
+    <a href="Main.dc.html" aria-current="page" style="width: 66px; height: 52px; border-radius: 26px; background: rgba(255,255,255,0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: {{accent}}">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>
+      <span style="font-size: 10px; font-weight: 600">Home</span>
+    </a>
+    <a href="Main.dc.html" style="width: 66px; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #ffffff">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"></rect><rect x="13" y="3" width="8" height="8" rx="2"></rect><rect x="3" y="13" width="8" height="8" rx="2"></rect><rect x="13" y="13" width="8" height="8" rx="2"></rect></svg>
+      <span style="font-size: 10px; font-weight: 600">Discover</span>
+    </a>
+    <a href="Main.dc.html" style="width: 66px; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #ffffff">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
+      <span style="font-size: 10px; font-weight: 600">Events</span>
+    </a>
+    <a href="Main.dc.html" style="width: 66px; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #ffffff">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
+      <span style="font-size: 10px; font-weight: 600">Saved</span>
+    </a>
+    <a href="Main.dc.html" style="width: 66px; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: #ffffff">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+      <span style="font-size: 10px; font-weight: 600">Search</span>
+    </a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FF4D6D","options":["#FF4D6D","#0A84FF","#FF9F0A","#30D158"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#FF4D6D',
+      rows: [
+        { title: 'Event name', sub: 'Venue · City' },
+        { title: 'Event name', sub: 'Venue · City' },
+        { title: 'Event name', sub: 'Venue · City' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
